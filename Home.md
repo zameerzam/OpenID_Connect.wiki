@@ -1,17 +1,3 @@
+# OpenID Connect
 
-[Enter feedback here]
-
-
----
-#### Document Details
-
-⚠ *Do not edit this section. It is required for learn.microsoft.com ➟ GitHub issue linking.*
-
-* ID: c54adceb-9510-aeb5-0c61-c0d052459cda
-* Version Independent ID: 0ff6b6b2-2802-9534-8963-796b9c4a2a76
-* Content: [Web sign in with OpenID Connect - Azure Active Directory B2C](https://learn.microsoft.com/en-us/azure/active-directory-b2c/openid-connect)
-* Content Source: [articles/active-directory-b2c/openid-connect.md](https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/active-directory-b2c/openid-connect.md)
-* Service: **active-directory**
-* Sub-service: **b2c**
-* GitHub Login: @kengaderdus
-* Microsoft Alias: **kengaderdus**
+OpenID Connect is an authentication protocol, built on top of OAuth 2.0, that can be used to securely sign users in to web applications. By using the Azure Active Directory B2C (Azure AD B2C) implementation of OpenID Connect, you can outsource sign-up, sign in, and other identity management experiences in your web applications to Microsoft Entra ID. This guide shows you how to do so in a language-independent manner. It describes how to send and receive HTTP messages without using any of our open-source libraries.
